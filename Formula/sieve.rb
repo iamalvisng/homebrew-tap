@@ -1,25 +1,25 @@
 class Sieve < Formula
   desc "Code intelligence for coding agents: a symbol graph with call edges."
   homepage "https://github.com/iamalvisng/sieve"
-  version "0.2.12"
+  version "0.2.13"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/iamalvisng/sieve/releases/download/v0.2.12/sieve-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "db4dc5c5dc32d9b424fbd2e356a724d8a58c171bf2a3223c6c5b78ff9aa3c89d"
+      url "https://github.com/iamalvisng/sieve/releases/download/v0.2.13/sieve-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "7b621dc781fff737ebe326117b963177fdf2ef16213332f651cf2e74e6d32315"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iamalvisng/sieve/releases/download/v0.2.12/sieve-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "600ea0ebaff6827c1bd290275858466798965af15c4483ac9a9cb16f7cf1b37b"
+      url "https://github.com/iamalvisng/sieve/releases/download/v0.2.13/sieve-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "6775f39073c371dc6657456edf8b75ab7bc35d681e813d6d64f1631862b75675"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/iamalvisng/sieve/releases/download/v0.2.12/sieve-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6a206ddfabe76c80f04d4504499d9044a9416b12e9d7780c6fc9e8d569b6340a"
+      url "https://github.com/iamalvisng/sieve/releases/download/v0.2.13/sieve-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b07eeca5879dcc05be653340c55981937f1b6a9e6bd13abd71b13887d0c69423"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/iamalvisng/sieve/releases/download/v0.2.12/sieve-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "367cc506f51ab7fc42c58a2d6d5b79f083fc8553903bb9003c70e21d9cbb4b7f"
+      url "https://github.com/iamalvisng/sieve/releases/download/v0.2.13/sieve-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "40be635d89d0e9616d7bfa373f1469b0af1078c23d3eccb47138af4815420f33"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
